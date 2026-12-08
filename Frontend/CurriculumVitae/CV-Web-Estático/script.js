@@ -3736,6 +3736,16 @@ const EXTRA_UI_TRANSLATIONS = {
 
 const PROJECT_TRANSLATIONS = {
   games: {
+  "horror-escape-room-vr": {
+    "en": {
+      "status": "Completed · 2023–2026",
+      "description": "A psychological horror escape room with hands-on VR interactions, spatial audio and puzzles. Explore the house, inspect your surroundings and find a way out."
+    },
+    "de": {
+      "status": "Abgeschlossen · 2023–2026",
+      "description": "Ein Psychohorror-Escape-Room mit physischen VR-Interaktionen, Raumklang und Rätseln. Erkunde das Haus, untersuche die Umgebung und finde den Ausgang."
+    }
+  },
   "hitman": {
     "en": {
       "status": "In development",
@@ -4109,6 +4119,7 @@ const UI_TRANSLATIONS = {
     "playable.pydew.desc": "Playable version of PyDew Valley. Run it directly in the browser or access the Windows version.",
     "spellbound.desc": "Deck-building card battler developed with Unity and C#.",
     "shadergraph.desc": "Collection of procedural shaders and dynamic visual effects created with Unity Shader Graph.",
+    "horrorEscapeRoom.desc": "Horror escape room built for VR. Explore the house, solve puzzles and play in the browser with the keyboard and mouse XR simulator.",
     "action.play": "PLAY ONLINE",
     "action.downloadwin": "DOWNLOAD WINDOWS",
     "action.viewitch": "VIEW ON ITCH.IO",
@@ -4194,6 +4205,7 @@ const UI_TRANSLATIONS = {
     "playable.pydew.desc": "Versión jugable de PyDew Valley. Puedes ejecutarla directamente en el navegador o acceder a la versión para Windows.",
     "spellbound.desc": "Card battler de construcción de mazos desarrollado con Unity y C#.",
     "shadergraph.desc": "Colección de shaders procedurales y efectos visuales dinámicos creados con Unity Shader Graph.",
+    "horrorEscapeRoom.desc": "Escape room de terror creado para VR. Explora la casa, resuelve puzles y juega en el navegador con el simulador XR de teclado y ratón.",
     "action.play": "JUGAR ONLINE",
     "action.downloadwin": "DESCARGAR WINDOWS",
     "action.viewitch": "VER EN ITCH.IO",
