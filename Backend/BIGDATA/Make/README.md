@@ -33,6 +33,7 @@ Generado automáticamente a partir de [`registro_commits.csv`](registro_commits.
 
 | Fecha UTC | Autor | Mensaje | Commit |
 | --- | --- | --- | --- |
+| 2026-12-24T04:10:14Z | NachoSLKN | Publish NASCOR VR Metro Simulator alongside Horror Escape Room VR | [`c35fb47`](https://github.com/NachoSLKN/Desarrollo-Web/commit/c35fb47a68cbc464c506878720f6d3396217bf7f) |
 | 2026-12-11T06:40:16Z | NachoSLKN | Feature Unity VR credential and expiry | [`c6c1d18`](https://github.com/NachoSLKN/Desarrollo-Web/commit/c6c1d185a975d1d3013127546f395cb06a1cc39e) |
 | 2026-11-22T11:32:04Z | NachoSLKN | test: verificar lectura CSV en Make | [`17f409d`](https://github.com/NachoSLKN/Desarrollo-Web/commit/17f409d235dd0b048fe86a4587466577f2e94ec3) |
 | 2026-11-22T09:44:55Z | NachoSLKN | Inicializar automatizacion Big Data con Make | [`3640a09`](https://github.com/NachoSLKN/Desarrollo-Web/commit/3640a0905adeacbce690ed477f806498e91307a1) |
