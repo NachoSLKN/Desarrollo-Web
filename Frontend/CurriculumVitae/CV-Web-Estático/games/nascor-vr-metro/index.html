@@ -1,9 +1,9 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NASCOR VR · Simulador de metro</title>
+<title>Simulador de metro</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#030608;color:#f0f8fa;font:500 14px/1.5 system-ui,sans-serif;overflow:hidden}
@@ -11,7 +11,7 @@ canvas{display:block;width:100vw;height:100dvh;outline:none}
 #splash{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:2.5vh;background:#000;transition:opacity .55s}
 #splash img{display:block;width:min(95vw,118vh);height:65vh;object-fit:contain}
 footer{width:min(80vw,420px)}
-header{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.13em}
+header{display:flex;justify-content:center;font-size:12px;letter-spacing:.13em}
 .track{height:4px;background:#1a3039;margin:14px 0}
 #bar{height:100%;background:#32e7ed;transform:scaleX(0);transform-origin:left;transition:transform .18s}
 #msg{color:#b4c6cf;text-align:center;margin:0}
@@ -25,7 +25,7 @@ button{color:#eaffff;border:1px solid #4ddbe1;background:#0a252b;padding:10px 24
 <section id="splash">
 <img src="splash.png" alt="Logotipo de NACHUSLKN" fetchpriority="high">
 <footer>
-<header><strong>NASCOR VR &nbsp; / &nbsp; METRO</strong><span id="percent">0 %</span></header>
+<header><span id="percent">0 %</span></header>
 <div class="track"><div id="bar"></div></div>
 <p role="status" id="msg">Cargando la estación…</p>
 </footer>

@@ -3748,6 +3748,16 @@ const EXTRA_UI_TRANSLATIONS = {
 
 const PROJECT_TRANSLATIONS = {
   games: {
+  "nascor-vr-metro": {
+    "en": {
+      "status": "Playable demo",
+      "description": "Step into the cab, answer the phone and enter the code. Drive the metro in your browser with the XR simulator. No headset required."
+    },
+    "de": {
+      "status": "Spielbare Demo",
+      "description": "Steig in den Führerstand, nimm den Anruf an und gib den Code ein. Fahre die U-Bahn mit dem XR-Simulator im Browser. Keine VR-Brille erforderlich."
+    }
+  },
   "horror-escape-room-vr": {
     "en": {
       "status": "Completed · 2023–2026",
