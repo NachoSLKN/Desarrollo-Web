@@ -33,6 +33,7 @@ Generado automáticamente a partir de [`registro_commits.csv`](registro_commits.
 
 | Fecha UTC | Autor | Mensaje | Commit |
 | --- | --- | --- | --- |
+| 2026-12-26T12:20:09Z | NachoSLKN | Update Metro VR portfolio cover | [`d4305bb`](https://github.com/NachoSLKN/Desarrollo-Web/commit/d4305bbdcc27115ee5ef33c5a6defac3d5880ff2) |
 | 2026-12-25T16:50:25Z | NachoSLKN | Restore Metro VR simulator on WebGL and consolidate PyDew Valley on v1.0 | [`6165688`](https://github.com/NachoSLKN/Desarrollo-Web/commit/6165688ead2b990247e463e2ffa9f72e9edef44b) |
 | 2026-12-24T04:10:14Z | NachoSLKN | Publish NASCOR VR Metro Simulator alongside Horror Escape Room VR | [`c35fb47`](https://github.com/NachoSLKN/Desarrollo-Web/commit/c35fb47a68cbc464c506878720f6d3396217bf7f) |
 | 2026-12-11T06:40:16Z | NachoSLKN | Feature Unity VR credential and expiry | [`c6c1d18`](https://github.com/NachoSLKN/Desarrollo-Web/commit/c6c1d185a975d1d3013127546f395cb06a1cc39e) |
