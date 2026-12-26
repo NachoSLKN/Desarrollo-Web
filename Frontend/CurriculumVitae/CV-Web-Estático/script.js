@@ -3751,11 +3751,11 @@ const PROJECT_TRANSLATIONS = {
   "nascor-vr-metro": {
     "en": {
       "status": "Playable demo",
-      "description": "Step into the cab, answer the phone and enter the code. Drive the metro in your browser with the XR simulator. No headset required."
+      "description": "Step into the metro cab, answer the phone and enter the code. Operate the throttle and brake in virtual reality."
     },
     "de": {
       "status": "Spielbare Demo",
-      "description": "Steig in den Führerstand, nimm den Anruf an und gib den Code ein. Fahre die U-Bahn mit dem XR-Simulator im Browser. Keine VR-Brille erforderlich."
+      "description": "Steig in den Führerstand der U-Bahn, nimm den Anruf an und gib den Code ein. Bediene Fahrhebel und Bremse in der virtuellen Realität."
     }
   },
   "horror-escape-room-vr": {
@@ -4141,7 +4141,7 @@ const UI_TRANSLATIONS = {
     "playable.pydew.desc": "Playable version of PyDew Valley. Run it directly in the browser or access the Windows version.",
     "spellbound.desc": "Deck-building card battler developed with Unity and C#.",
     "shadergraph.desc": "Collection of procedural shaders and dynamic visual effects created with Unity Shader Graph.",
-    "nascorMetro.desc": "Step into the metro cab, answer the phone and enter the code. Control the train with the throttle and brake using your keyboard and mouse.",
+    "nascorMetro.desc": "Step into the metro cab, answer the phone and enter the code. Operate the throttle and brake in virtual reality.",
     "horrorEscapeRoom.desc": "Horror escape room built for VR. Explore the house, solve puzzles and play in the browser with the keyboard and mouse XR simulator.",
     "action.play": "PLAY ONLINE",
     "action.downloadwin": "DOWNLOAD WINDOWS",
@@ -4228,7 +4228,7 @@ const UI_TRANSLATIONS = {
     "playable.pydew.desc": "Versión jugable de PyDew Valley. Puedes ejecutarla directamente en el navegador o acceder a la versión para Windows.",
     "spellbound.desc": "Card battler de construcción de mazos desarrollado con Unity y C#.",
     "shadergraph.desc": "Colección de shaders procedurales y efectos visuales dinámicos creados con Unity Shader Graph.",
-    "nascorMetro.desc": "Entra en la cabina del metro, atiende la llamada e introduce la clave. Maneja la palanca y el freno con el teclado y el ratón.",
+    "nascorMetro.desc": "Entra en la cabina del metro, atiende la llamada e introduce la clave. Maneja la palanca y el freno en realidad virtual.",
     "horrorEscapeRoom.desc": "Escape room de terror creado para VR. Explora la casa, resuelve puzles y juega en el navegador con el simulador XR de teclado y ratón.",
     "action.play": "JUGAR ONLINE",
     "action.downloadwin": "DESCARGAR WINDOWS",
@@ -4315,7 +4315,7 @@ const UI_TRANSLATIONS = {
     "playable.pydew.desc": "Spielbare Version von PyDew Valley. Direkt im Browser starten oder die Windows-Version öffnen.",
     "spellbound.desc": "Deckbuilding-Kartenkampfspiel, entwickelt mit Unity und C#.",
     "shadergraph.desc": "Sammlung prozeduraler Shader und dynamischer visueller Effekte, erstellt mit Unity Shader Graph.",
-    "nascorMetro.desc": "Steig in den Führerstand der U-Bahn, nimm den Anruf an und gib den Code ein. Bediene Fahrhebel und Bremse mit Tastatur und Maus.",
+    "nascorMetro.desc": "Steig in den Führerstand der U-Bahn, nimm den Anruf an und gib den Code ein. Bediene Fahrhebel und Bremse in der virtuellen Realität.",
     "action.play": "ONLINE SPIELEN",
     "action.downloadwin": "WINDOWS HERUNTERLADEN",
     "action.viewitch": "AUF ITCH.IO ANSEHEN",
