@@ -4483,3 +4483,14 @@ document.addEventListener("click", (event) => {
 document.addEventListener("DOMContentLoaded", () => {
   setUiLanguage(currentUiLanguage, false);
 });
+
+const metroDialog = document.getElementById("metro-dialog");
+const metroPreview = document.getElementById("metro-preview");
+if (metroDialog && metroPreview) {
+  const frame = metroDialog.querySelector("iframe");
+  metroPreview.addEventListener("click", () => {
+    frame.src = metroPreview.parentElement.querySelector(".play-link").href;
+    metroDialog.showModal();
+  });
+  metroDialog.addEventListener("close", () => frame.removeAttribute("src"));
+}

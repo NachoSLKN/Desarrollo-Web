@@ -128,7 +128,7 @@
 </article>
 <article class="project-card featured-project">
   <div class="project-screen">
-    <div class="video-frame">
+    <div class="video-frame metro-frame">
       <img class="project-video" src="./games/nascor-vr-metro/portada.png" alt="Metro VR" loading="lazy" style="object-fit:contain">
     </div>
   </div>
@@ -137,7 +137,12 @@
     <h3>Metro VR</h3>
     <p data-i18n="nascorMetro.desc">Step into the cab, answer the phone and enter the code. Drive the metro in your browser with the XR simulator.</p>
     <div class="tech-list"><span>UNITY 6</span><span>C#</span><span>XR</span><span>WEBGL</span></div>
-    <div class="project-actions"><a class="terminal-link play-link" data-i18n="action.play" href="./games/nascor-vr-metro/index.html" rel="noopener noreferrer" target="_blank">PLAY ONLINE</a></div>
+    <div class="project-actions">
+      <a class="terminal-link play-link" data-i18n="action.play" href="./games/nascor-vr-metro/index.html" rel="noopener noreferrer" target="_blank">PLAY ONLINE</a>
+      <a class="terminal-link" data-i18n="action.github" href="https://github.com/NachoSLKN/Desarrollo-Videojuegos/tree/main/UNITY/NASCOR_VR_METRO" target="_blank" rel="noopener noreferrer">VIEW ON GITHUB</a>
+      <button class="terminal-link secondary-link" type="button" id="metro-preview" aria-haspopup="dialog" data-i18n="action.gameplay">WATCH GAMEPLAY</button>
+      <a class="terminal-link secondary-link" data-i18n="action.improvements" href="https://github.com/NachoSLKN/Desarrollo-Web/commit/6165688ead2b990247e463e2ffa9f72e9edef44b" target="_blank" rel="noopener noreferrer">VIEW IMPROVEMENTS</a>
+    </div>
   </div>
 </article>
 <article class="project-card featured-project">
@@ -1091,6 +1096,10 @@
 <a data-i18n="footer.back" href="#inicio">BACK TO PIP-BOY ↑</a>
 </footer>
 </main>
+<dialog id="metro-dialog" aria-label="Metro VR">
+  <form method="dialog"><strong>Metro VR</strong> <button class="terminal-link" autofocus aria-label="Close Metro VR">&times;</button></form>
+  <iframe title="Metro VR - XR Simulator" allowfullscreen></iframe>
+</dialog>
 <script src="script.js" type="module"></script>
 </body>
 </html>

@@ -2865,3 +2865,16 @@ iframe:-webkit-full-screen {
     width: 88px;
   }
 }
+
+.metro-frame::after { content: "PLAYBACK // METRO VR"; }
+#metro-dialog {
+  width: min(94vw, 1280px);
+  margin: auto;
+  padding: 12px;
+  color: #bfffbf;
+  background: #020b05;
+  border: 1px solid #40ff64;
+}
+#metro-dialog::backdrop { background: #000c; }
+#metro-dialog form { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+#metro-dialog iframe { display: block; width: 100%; height: min(72dvh, 52vw); border: 0; }
